@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🏭 ⚙️ 📜 📒 🧰 🧃 🦋 Manufacturing Event Ledger
+## 🏭 Manufacturing Event Ledger
 
-**About:** Manufacturing batch, inspection, and release provenance with SQLite integrity checks.
+**About ⚙️:** Manufacturing batch, inspection, and release provenance 📜 with SQLite integrity checks. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-manufacturing-event-ledger/](https://simoouahbighalinoa.github.io/eco-manufacturing-event-ledger/)
+📒 **Website:** [https://simoouahbighalinoa.github.io/eco-manufacturing-event-ledger/](https://simoouahbighalinoa.github.io/eco-manufacturing-event-ledger/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧃
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦋 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
