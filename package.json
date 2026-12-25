@@ -1,5 +1,5 @@
 {
-  "name": "eco-manufacturing-event-ledger",
+  "name": "@eco/manufacturing-event-ledger",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
